@@ -22,9 +22,9 @@
 <img width="1148" height="640" alt="image" src="https://github.com/user-attachments/assets/b8802cf1-65c5-454b-9ada-34cd52cdd3e9" />
 
 ### 7. Cliquer sur Créer un profil
-<img width="1903" height="997" alt="image" src="https://github.com/user-attachments/assets/5f3987b4-8240-40af-8c1a-a99a129264b1" />
+<img width="1903" height="600" alt="image" src="https://github.com/user-attachments/assets/5f3987b4-8240-40af-8c1a-a99a129264b1" />
 
-### 7. Entrer votre nom complet, sélectionner votre équipe (ou crée la si elle est inexistante)
+### 8. Entrer votre nom complet, sélectionner votre équipe (ou crée la si elle est inexistante)
 <img width="515" height="637" alt="image" src="https://github.com/user-attachments/assets/61a863d3-e5d0-4372-aebc-251fa9342908" />
 
 
