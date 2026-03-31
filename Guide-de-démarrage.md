@@ -10,7 +10,7 @@
 <img width="1148" height="640" alt="image" src="https://github.com/user-attachments/assets/b8802cf1-65c5-454b-9ada-34cd52cdd3e9" />
 
 ### 4. Cliquer sur Créer un profil
-<img width="1903" height="997" alt="image" src="https://github.com/user-attachments/assets/5f3987b4-8240-40af-8c1a-a99a129264b1" />
+<img width="1903" height="600" alt="image" src="https://github.com/user-attachments/assets/5f3987b4-8240-40af-8c1a-a99a129264b1" />
 
 ### 5. Entrer votre nom complet, sélectionner votre équipe (ou crée la si elle est inexistante)
 <img width="515" height="637" alt="image" src="https://github.com/user-attachments/assets/61a863d3-e5d0-4372-aebc-251fa9342908" />
@@ -19,6 +19,6 @@
 <img width="732" height="697" alt="image" src="https://github.com/user-attachments/assets/9bef595e-267c-46d7-a79a-c70adc84292f" />
 
 ### 7. Choisisser un test parmi la liste et cliquer continuer, liser les instructions et cliquer sur démarrer le tutoriel
-<img width="1816" height="693" alt="image" src="https://github.com/user-attachments/assets/a1fe5cd5-1b10-4934-9217-b5d8354055a9" />
+<img width="1816" height="500" alt="image" src="https://github.com/user-attachments/assets/a1fe5cd5-1b10-4934-9217-b5d8354055a9" />
 
 <img width="1918" height="700" alt="image" src="https://github.com/user-attachments/assets/8f4522d1-8567-4194-80e3-95b66c6fa93c" />
