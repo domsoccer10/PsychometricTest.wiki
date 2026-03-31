@@ -19,7 +19,7 @@
 <img width="348" height="528" alt="image" src="https://github.com/user-attachments/assets/e6eb1a0b-2354-491b-b775-cc4b5d76e3ba" />
 
 ### 6. Vous aurez maintenant accès à l'application. Si vous êtes en ligne, cliquer sur Fichier/Synchronisation afin d'obtenir les dernières statistiques du serveur
-<img width="1148" height="640" alt="image" src="https://github.com/user-attachments/assets/b8802cf1-65c5-454b-9ada-34cd52cdd3e9" />
+<img width="1148" height="500" alt="image" src="https://github.com/user-attachments/assets/b8802cf1-65c5-454b-9ada-34cd52cdd3e9" />
 
 ### 7. Cliquer sur Créer un profil
 <img width="1903" height="600" alt="image" src="https://github.com/user-attachments/assets/5f3987b4-8240-40af-8c1a-a99a129264b1" />
