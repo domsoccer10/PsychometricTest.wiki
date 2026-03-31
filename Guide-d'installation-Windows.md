@@ -6,7 +6,7 @@
 <img width="737" height="842" alt="image" src="https://github.com/user-attachments/assets/07243264-3ab7-4b82-b314-b849c255955f" />
 
 ### 2. Rendez-vous a l'adresse suivante: https://github.com/domsoccer10/PsychometricTest/releases et télécharger la dernière version publiée
-<img width="1158" height="502" alt="image" src="https://github.com/user-attachments/assets/d02c392c-c654-4651-a78b-d1e5f156c666" />
+<img width="1158" height="450" alt="image" src="https://github.com/user-attachments/assets/d02c392c-c654-4651-a78b-d1e5f156c666" />
 
 ### 3. Enregistrer le fichier .exe à dans le dossier que vous avez préalablement créé et lancer l'application
 <img width="848" height="302" alt="image" src="https://github.com/user-attachments/assets/9e6bd63e-0ddf-4dc4-a532-2baebdc06fc2" />
