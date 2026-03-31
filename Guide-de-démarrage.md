@@ -1,3 +1,5 @@
+## &#9888; Assurer vous d'utiliser le plus grand écran possible pour utiliser le plein potentiel des tests
+
 ### 1. À l'ouverture de l'application: Entrer votre email, créer un mot de passe et cliquer sur Créer un compte
 <img width="665" height="422" alt="image" src="https://github.com/user-attachments/assets/2d45ede8-cbe7-46a2-a9f6-d3917e9a9ff6" />
 
@@ -19,3 +21,4 @@
 ### 7. Choisisser un test parmi la liste et cliquer continuer, liser les instructions et cliquer sur démarrer le tutoriel
 <img width="1816" height="693" alt="image" src="https://github.com/user-attachments/assets/a1fe5cd5-1b10-4934-9217-b5d8354055a9" />
 
+<img width="1918" height="700" alt="image" src="https://github.com/user-attachments/assets/8f4522d1-8567-4194-80e3-95b66c6fa93c" />
